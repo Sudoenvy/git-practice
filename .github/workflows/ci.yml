@@ -12,6 +12,7 @@ jobs:
       - name: Проверка README
         run: test -f README.md && echo "README на месте"
   lint:
+    needs: build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
