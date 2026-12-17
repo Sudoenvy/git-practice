@@ -11,3 +11,8 @@ jobs:
       - run: ls -la
       - name: Проверка README
         run: test -f README.md && echo "README на месте"
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: echo "второй джоб"
